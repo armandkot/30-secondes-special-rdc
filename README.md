@@ -1,14 +1,18 @@
 # 30 SECONDES – SPÉCIAL RDC
 
-Web-first party game. Android and iPhone are planned for a later phase.
+Responsive French-language web game. Web launches first; Android and iPhone are deferred.
 
-The responsive web application includes physical companion and standalone digital modes, a 150-card French challenge deck, timer, teams, scoring and local session save/resume.
+## Included
+- 150 mixed challenge cards and 750 prompts
+- Physical companion mode and standalone digital mode
+- 2–6 teams, timer, scoring, configurable winning score
+- Responsive desktop and mobile browser interface
+- Congolese flag-inspired navy, red and yellow branding
 
 ## Run locally
+Node.js 20+: `npm install`, then `npm run dev`.
 
-- Node.js 20+
-- `npm install`
-- `npm run dev`
-- `npm run build`
+## Production build
+`npm run build` (the prebuild step reconstructs the bundled 150-card deck).
 
-See the source files for implementation details.
+The first release is an MVP for user playtesting. Editorial review and testing on real devices should precede commercial release.
